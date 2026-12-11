@@ -1,0 +1,11 @@
+
+From: Bank Security Team <security-alert@bank-verification.example>
+To: student@example.com
+Subject: URGENT: Your Bank Account Will Be Suspended!
+Reply-To: verify-account@example.net
+Return-Path: mailer@example.net
+Received: from mail.example.net
+Authentication-Results:
+SPF: Fail
+DKIM: Fail
+DMARC: Fail

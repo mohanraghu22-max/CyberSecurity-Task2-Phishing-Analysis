@@ -1,0 +1,35 @@
+
+TASK 2: PHISHING EMAIL ANALYSIS
+
+STEP 4: SUSPICIOUS LINK ANALYSIS
+
+Objective:
+To identify suspicious URLs present in the email.
+
+Sample URL:
+https://bank-verification.example/login
+
+Analysis:
+
+1. The URL uses a domain that has not been verified
+   as belonging to a genuine bank.
+
+2. The domain name creates an impression of a
+   banking security service.
+
+3. The link requests users to visit an account login
+   page.
+
+4. The URL should not be trusted without independent
+   verification.
+
+Finding:
+The URL is suspicious because its domain does not
+establish the identity of a genuine bank.
+
+Conclusion:
+Suspicious links can be used to redirect users to
+fraudulent websites and steal sensitive information.
+
+Safety:
+The sample URL is fictional. No link was opened.

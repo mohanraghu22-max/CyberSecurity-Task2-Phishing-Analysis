@@ -1,0 +1,45 @@
+
+TASK 2: PHISHING EMAIL ANALYSIS
+
+STEP 3: EMAIL HEADER ANALYSIS
+
+Objective:
+To examine email header fields and identify suspicious characteristics.
+
+Tools:
+Google Admin Toolbox - Messageheader.
+
+HEADER ANALYSIS:
+
+1. From:
+Identifies the displayed sender's email address.
+
+2. Reply-To:
+Shows a different reply address.
+
+3. Return-Path:
+Shows the fictional delivery return address.
+
+4. Received:
+Provides information about the email delivery route.
+
+5. SPF:
+Failed in the simulated example.
+
+6. DKIM:
+Failed in the simulated example.
+
+7. DMARC:
+Failed in the simulated example.
+
+FINDINGS:
+The simulated email header contains suspicious
+characteristics that require further investigation.
+
+CONCLUSION:
+Email header analysis helps identify inconsistencies
+and authentication problems.
+
+Note:
+These are simulated educational findings, not
+results from a real email header.

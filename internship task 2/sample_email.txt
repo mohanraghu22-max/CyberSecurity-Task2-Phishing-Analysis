@@ -1,0 +1,20 @@
+
+From: Bank Security Team <security-alert@bank-verification.example>
+To: Student User
+Date: 11 December 2026
+Subject: URGENT: Your Bank Account Will Be Suspended!
+
+Dear Customer,
+
+We have detected unusual activity in your bank account.
+
+For security reasons, your account requires immediate verification.
+
+Failure to complete verification within 24 hours may result in temporary account suspension.
+
+Please verify your account information immediately using the link below:
+
+https://bank-verification.example/login
+
+Thank you,
+Bank Security Department

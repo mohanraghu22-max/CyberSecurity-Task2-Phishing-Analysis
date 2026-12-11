@@ -1,0 +1,40 @@
+
+TASK 2: PHISHING EMAIL ANALYSIS
+
+STEP 5: EMAIL CONTENT ANALYSIS
+
+Objective:
+To identify suspicious characteristics in the email body.
+
+SAMPLE EMAIL ANALYSIS:
+
+1. Urgent Language:
+The email uses the word "URGENT" to create
+pressure on the recipient.
+
+2. Threatening Language:
+It threatens temporary account suspension.
+
+3. Generic Greeting:
+The email starts with "Dear Customer"
+instead of using the recipient's name.
+
+4. Fear Tactics:
+It creates fear by mentioning unusual
+account activity.
+
+5. Request for Verification:
+It asks the recipient to verify account
+information immediately.
+
+6. Spelling and Grammar:
+No obvious spelling mistakes are present
+in this fictional sample.
+
+FINDINGS:
+The email uses urgency, fear and account
+suspension threats to influence the recipient.
+
+CONCLUSION:
+These characteristics are common social
+engineering techniques used in phishing emails.

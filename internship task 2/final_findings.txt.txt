@@ -1,0 +1,56 @@
+
+CYBER SECURITY INTERNSHIP
+TASK 2: PHISHING EMAIL ANALYSIS
+
+STEP 6: FINAL FINDINGS
+
+OBJECTIVE:
+To summarize the phishing indicators identified
+during the email analysis.
+
+IDENTIFIED PHISHING INDICATORS:
+
+1. Sender Address:
+The sender's identity could not be verified.
+
+2. Email Header:
+The simulated header showed SPF, DKIM
+and DMARC authentication failures.
+
+3. Reply-To Address:
+The Reply-To address differed from the
+displayed sender address.
+
+4. Suspicious Link:
+The email contained an unverified
+bank verification URL.
+
+5. Urgent Language:
+The subject used the word "URGENT".
+
+6. Threatening Language:
+The email threatened account suspension.
+
+7. Generic Greeting:
+The email used "Dear Customer".
+
+8. Social Engineering:
+The email used fear and urgency to
+influence the recipient.
+
+OVERALL RESULT:
+The sample email demonstrates multiple
+common characteristics of phishing emails.
+
+FINAL CONCLUSION:
+This analysis helped identify common phishing
+techniques, suspicious sender information,
+email authentication issues, suspicious links
+and social engineering tactics.
+
+The exercise improved my understanding of
+email threat detection and cyber security awareness.
+
+NOTE:
+The email and header information used in this
+exercise are fictional educational examples.
